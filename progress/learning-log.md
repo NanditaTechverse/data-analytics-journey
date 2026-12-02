@@ -7,6 +7,7 @@
 | Day 3 | 26 Nov 2026 | Python strings, SQL logical operators and sorting | Completed |
 | Day 4 | 27 Nov 2026 | Python If-Else, comparison and logical operators, SQL filtering and sorting| Completed |
 | Day 5 | 1 Dec 2026 | Python match-case, SQL aggregate functions, GROUP BY, HAVING | Completed |
+| Day 6 | 2 Dec 2026 | Python loops (for, while, break, continue), SQL JOINs and 8 practice questions | Completed |
 
 
 ## Learning Goals
