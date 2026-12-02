@@ -18,7 +18,7 @@ for i in range(1, 21):
     print(i)
     
 
-# secret number that user guesses
+
     sec_num = 13
     while True:
         guess = int(input("Guess the number: "))
