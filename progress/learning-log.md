@@ -8,6 +8,8 @@
 | Day 4 | 27 Nov 2026 | Python If-Else, comparison and logical operators, SQL filtering and sorting| Completed |
 | Day 5 | 1 Dec 2026 | Python match-case, SQL aggregate functions, GROUP BY, HAVING | Completed |
 | Day 6 | 2 Dec 2026 | Python loops (for, while, break, continue), SQL JOINs and 8 practice questions | Completed |
+| Day 7 | 4 Dec 2026 | Python and SQL practice, topic-wise exercises | Completed |
+| Day 8 | 5 Dec 2026 | Python Functions, SQL Aggregate Functions (COUNT, SUM, AVG, MAX, MIN), GROUP BY, HAVING | Completed |
 
 
 ## Learning Goals
