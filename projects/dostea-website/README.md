@@ -39,6 +39,14 @@ The goal is to create a visually engaging, interactive and responsive website wh
 
 Currently under development. More features and improvements are being added as I learn.
 
+# DOSTEA — Project Updates
+
+## Recent Progress
+
+- Created transparent drink visuals for the signature bubble tea collection.
+- Maintained consistent branding across menu drinks.
+- Continued developing the DOSTEA menu page.
+
 ---
 
 **Created with ♡ by Nandita Patnaik**
