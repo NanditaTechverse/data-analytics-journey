@@ -47,6 +47,14 @@ Currently under development. More features and improvements are being added as I
 - Maintained consistent branding across menu drinks.
 - Continued developing the DOSTEA menu page.
 
+### Design & Development Progress
+
+- Created a multi-page cafe website.
+- Designed a signature bubble tea collection.
+- Added flavour-specific drink visuals.
+- Working on interactive animations and user experience.
+
+
 ---
 
 **Created with ♡ by Nandita Patnaik**
